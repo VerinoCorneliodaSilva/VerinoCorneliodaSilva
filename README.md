@@ -27,19 +27,7 @@
 ## 🛠️ Tecnologias
 
 <div align="center">
-
-Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark" />
-
-Backend Development & Database
-
-<img src="https://skillicons.dev/icons?i=php,nodejs,express,mysql&theme=dark" />
-
-Tools & Development Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,tailwind,docker,vscode,figma,git,github,linux,npm,pnpm&perline=16"/>
 </div>
 
 ## 🔥 A minha atividade
@@ -49,6 +37,12 @@ Tools & Development Environment
 <img src="https://streak-stats.demolab.com?user=VerinoCorneliodaSilva&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 
 </div>
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Houria-hs&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=F8BBD0&hide_border=true"/>
+
+</p>
 
 <div align="center">
 
