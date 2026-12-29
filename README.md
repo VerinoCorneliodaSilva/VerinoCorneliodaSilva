@@ -11,9 +11,18 @@
 - 🚀 Apaixonado por desenvolvimento web
 - 🌱 Sempre a aprender novas tecnologias
 
-<a href="https://www.linkedin.com/in/verino-corn%C3%A9lio-da-silva-731483393/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bg%2B7DD985R9uPa7BJ3ByCsQ%3D%3D"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+ <a href="https://www.linkedin.com/in/verino-corn%C3%A9lio-da-silva-731483393/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bg%2B7DD985R9uPa7BJ3ByCsQ%3D%3D" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/linkedin.png"
+       width="40"
+       alt="LinkedIn"/>
+</a>
 
-<a href="https://www.instagram.com/verino_cs?fqnt=MWY50TBwempoZTJkaw=="><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+<a href="https://www.instagram.com/verino_cs?fqnt=MWY50TBwempoZTJkaw==" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/instagram-new.png"
+       width="40"
+       alt="Instagram"/>
+</a>
 
 ## 🛠️ Tecnologias
 
