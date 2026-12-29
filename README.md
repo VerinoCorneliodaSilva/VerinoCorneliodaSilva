@@ -11,18 +11,7 @@
 - 🚀 Apaixonado por desenvolvimento web
 - 🌱 Sempre a aprender novas tecnologias
 
- <a href="https://www.linkedin.com/in/verino-cornélio-da-silva-731483393" target="_blank">
-  <img src="https://img.icons8.com/fluency/48/linkedin.png"
-       width="40"
-       alt="LinkedIn"/>
-</a>
 
-
-<a href="https://www.instagram.com/verino_cs?fqnt=MWY50TBwempoZTJkaw==" target="_blank">
-  <img src="https://img.icons8.com/fluency/48/instagram-new.png"
-       width="40"
-       alt="Instagram"/>
-</a>
 
 ## 🛠️ Tecnologias
 
@@ -40,11 +29,25 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Houria-hs&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=F8BBD0&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VerinoCorneliodaSilva&bg_color=0d1117&color=22d3ee&line=22d3ee&point=22d3ee&area=true&area_color=a78bfa&hide_border=true"/>
 
 </p>
 
+## 🌐 Vamos nos conectar</h2>
+
 <div align="center">
 
+ <a href="https://www.linkedin.com/in/verino-cornélio-da-silva-731483393" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/linkedin.png"
+       width="40"
+       alt="LinkedIn"/>
+</a>
+
+
+<a href="https://www.instagram.com/verino_cs?fqnt=MWY50TBwempoZTJkaw==" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/instagram-new.png"
+       width="40"
+       alt="Instagram"/>
+</a>
 <h3>⭐ Obrigado pela visita!</h3>
  
