@@ -28,11 +28,10 @@
     <rect width="900" height="300" fill="url(#bg)"/>
     <circle class="orb" cx="90" cy="80" r="34" fill="#22d3ee" opacity=".18"/>
     <circle class="orb" cx="810" cy="100" r="52" fill="#a78bfa" opacity=".18" style="animation-delay:-3s"/>
-    <text x="450" y="70" font-size="20" fill="#8b949e">Olá, mundo! Bem-vindo ao</text>
-    <text x="450" y="128" font-size="52" font-weight="700" fill="url(#neon)">MEU PERFIL</text>
+    <text x="450" y="70" font-size="20" fill="#8b949e">Olá, mundo! Bem-vindo ao meu perfil</text>
+    <text x="450" y="128" font-size="52" font-weight="700" fill="url(#neon)">Verino Cornélio da Silva</text>
     <text class="mono r" x="450" y="180">&lt;Desenvolvedor Web /&gt;</text>
     <text class="mono r r2" x="450" y="180">Estudante de Sistemas Informáticos</text>
-    <text class="mono r r3" x="450" y="180">React • Node.js • TypeScript</text>
     <path class="w" fill="#22d3ee" opacity=".25" d="M0 250 Q225 205 450 250 T900 250 T1350 250 T1800 250 V300 H0Z"/>
     <path class="w2" fill="#a78bfa" opacity=".35" d="M0 265 Q225 300 450 265 T900 265 T1350 265 T1800 265 V300 H0Z"/>
   </g>
