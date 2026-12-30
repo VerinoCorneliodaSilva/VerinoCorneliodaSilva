@@ -21,17 +21,17 @@
 
 ## 🔥 A minha atividade
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=VerinoCorneliodaSilva&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-
-</div>
-
 <p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=VerinoCorneliodaSilva&bg_color=0d1117&color=22d3ee&line=22d3ee&point=22d3ee&area=true&area_color=a78bfa&hide_border=true"/>
 
 </p>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=VerinoCorneliodaSilva&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+
+</div>
 
 <div align="center">
   <picture>
