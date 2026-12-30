@@ -62,3 +62,10 @@
 </a>
 <h3>⭐ Obrigado pela visita!</h3>
  
+<div align="center">
+
+<h3>Building today. Innovating tomorrow. 🚀</h3>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:102A56,100:050A18&height=120&section=footer" width="100%"/>
+
+</div>
